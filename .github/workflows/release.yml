@@ -29,13 +29,12 @@ jobs:
           cache-to: type=gha,mode=max
       - name: the example works
         run: |
-          run() { docker run "$@"; }
           C="-v $PWD/deploy/inkwell.example.json:/config/inkwell.json:ro"
-          run --rm $C inkwell:try check-config
-          run -d --name t -p 8631:8631 $C inkwell:try --fake /usr/share/inkwell/fixtures/deskjet2050 serve
+          docker run --rm $C inkwell:try check-config
+          docker run -d --name inkwell-try -p 8631:8631 $C inkwell:try --fake /usr/share/inkwell/fixtures/deskjet2050 serve
           for i in $(seq 30); do curl -fsS http://127.0.0.1:8631/api/printer && break; sleep 1; done
           curl -fsS http://127.0.0.1:8631/ | grep -qi '<html'
-          docker logs t
+          docker logs inkwell-try
       - uses: docker/metadata-action@v5
         id: meta
         with:
