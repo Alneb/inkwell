@@ -1,0 +1,74 @@
+/* The colours, sizes and fonts everything uses. The fonts are bundled (@fontsource): the app needs
+   nothing from the internet. */
+
+:root {
+  /* Ground and surfaces: off-white page, white panels. */
+  --ins-bg: #fbfbf9;          /* page ground */
+  --ins-panel: #ffffff;       /* sidebars, option columns, bars, cards */
+  --ins-sunken: #f1f0ec;      /* previews, wells (a page shown on a desk) */
+  --ins-selected: #f4f3ef;    /* selected row */
+
+  /* Ink. */
+  --ins-ink: #121212;         /* text, structure rules, primary buttons */
+  --ins-ink-2: #5c5b57;       /* secondary text, labels (6.5:1 on --ins-bg) */
+  --ins-ink-3: #8a887f;       /* placeholders, dashed "absent" outlines (decor only) */
+
+  /* Rules: black for structure, light inside a region. */
+  --ins-rule: #121212;
+  --ins-rule-soft: #e4e3de;
+  --ins-rule-faint: #eeede8;
+  --ins-rule-mid: #d3d1c8;
+
+  /* Signals: few, muted, always with words. */
+  --ins-accent: #2b4c7e;      /* progress, links on hover, "working" */
+  --ins-ok: #2f7d4f;          /* done, ready */
+  --ins-fail: #a4461a;        /* failed, stopped, missing (4.9:1 on white) */
+
+  /* Type. */
+  --ins-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --ins-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --ins-label: 500 11px/1.3 var(--ins-mono);   /* UPPERCASE, letter-spacing .08em */
+  --ins-num: 400 12px/1.3 var(--ins-mono);     /* numbers, states, metadata */
+  --ins-body: 400 14px/1.45 var(--ins-sans);
+  --ins-title: 600 26px/1.15 var(--ins-sans);  /* page title, letter-spacing -.01em */
+  --ins-hero: 600 44px/1 var(--ins-sans);      /* one status word per screen, -.02em */
+
+  /* Shape and space. */
+  --ins-radius: 0;            /* square everything */
+  --ins-pad: 24px;            /* panel inset (20px on phones) */
+  --ins-row: 14px;            /* vertical padding of an option row */
+  --ins-bar-h: 52px;          /* top bar */
+  --ins-sheet-shadow: 0 1px 2px rgba(0,0,0,.12), 0 8px 24px rgba(0,0,0,.06); /* paper only */
+}
+
+body { margin: 0; background: var(--ins-bg); color: var(--ins-ink); font: var(--ins-body); }
+.ins-label { font: var(--ins-label); letter-spacing: .08em; text-transform: uppercase; color: var(--ins-ink-2); }
+.ins-num { font: var(--ins-num); }
+.ins-title { font: var(--ins-title); letter-spacing: -.01em; }
+.ins-hero { font: var(--ins-hero); letter-spacing: -.02em; }
+
+/* Buttons: primary is solid ink, secondary is an ink outline, tertiary is underlined text. */
+.ins-btn { all: unset; box-sizing: border-box; cursor: pointer; text-align: center; padding: 12px 16px; font: 500 15px/1.2 var(--ins-sans); }
+.ins-btn--primary { background: var(--ins-ink); color: var(--ins-panel); }
+.ins-btn--secondary { border: 1px solid var(--ins-ink); }
+.ins-btn--text { padding: 6px 0; text-decoration: underline; text-underline-offset: 3px; }
+.ins-btn:focus-visible { outline: 2px solid var(--ins-accent); outline-offset: 2px; }
+
+/* Segmented control: a ruled strip, the chosen cell filled with ink. */
+.ins-seg { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); border: 1px solid var(--ins-ink); font: 400 13px/1.2 var(--ins-sans); }
+.ins-seg > * { all: unset; cursor: pointer; text-align: center; padding: 9px 4px; }
+.ins-seg > * + * { border-left: 1px solid var(--ins-ink); }
+.ins-seg > [aria-pressed="true"] { background: var(--ins-ink); color: var(--ins-panel); }
+
+/* Gauge: a ruled box with a solid fill; absent = dashed outline plus a word in --ins-fail. */
+.ins-gauge { height: 14px; border: 1px solid var(--ins-ink); }
+.ins-gauge > i { display: block; height: 100%; background: var(--ins-ink); }
+.ins-gauge--absent { border-style: dashed; border-color: var(--ins-ink-3); }
+
+/* Progress: a 4 px track. */
+.ins-progress { height: 4px; background: var(--ins-rule-soft); }
+.ins-progress > i { display: block; height: 100%; background: var(--ins-accent); }
+
+/* Status mark: a small square, never a round dot. */
+.ins-mark { width: 8px; height: 8px; display: inline-block; background: var(--ins-ok); }
+.ins-mark--busy { background: var(--ins-accent); } .ins-mark--fail { background: var(--ins-fail); }

@@ -1,0 +1,8 @@
+/target
+__pycache__/
+*.pyc
+*.secret
+/secrets
+/.claude
+/dist
+

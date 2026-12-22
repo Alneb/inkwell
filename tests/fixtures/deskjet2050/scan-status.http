@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, max-age=0
+Pragma: no-cache
+Server: HP HTTP Server; HP Deskjet 2050 J510 series - CH350B; Serial Number: CN00TEST000001; Salsa_mp2 Built:Wed Apr 14, 2010 02:43:50PM {SLM2FN1006BR, ASIC id 0x00340100}
+Content-Type: text/xml
+Content-Length: 253
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN. -->
+<ScanStatus xmlns="http://www.hp.com/schemas/imaging/con/cnx/scan/2008/08/19">
+	<ScannerState>Idle</ScannerState>
+</ScanStatus>

@@ -1,0 +1,34 @@
+%!PS-Adobe-3.0
+%%BoundingBox: 0 0 595 842
+%%Title: inkwell fidelity test page
+<< /PageSize [595 842] >> setpagedevice
+/F { exch findfont exch scalefont setfont } def
+/y 800 def
+/line { /y y 4 index 1.6 mul sub def 72 y moveto show pop } def
+/Times-Roman 16 F 72 810 moveto (inkwell test page - A4, faithful-text check) show
+/y 790 def
+[6 8 10 12 14] { /s exch def
+  /Times-Roman s F /y y s 1.5 mul sub def 72 y moveto (Times ) show s 4 string cvs show ( pt: The quick brown fox jumps over the lazy dog 0123456789) show
+  /Helvetica s F /y y s 1.5 mul sub def 72 y moveto (Helvetica ) show s 4 string cvs show ( pt: The quick brown fox jumps over the lazy dog) show
+  /Times-Bold s F /y y s 1.5 mul sub def 72 y moveto (Times-Bold ) show s 4 string cvs show ( pt: reference bold weight) show
+} forall
+% hairlines: horizontal and vertical, widths 0.1 .. 1.0 pt
+/Helvetica 8 F
+/y y 30 sub def
+[0.1 0.25 0.5 0.75 1.0] { /w exch def
+  w setlinewidth 72 y moveto 300 y lineto stroke
+  310 y 3 sub moveto w 4 string cvs show ( pt horiz) show
+  /y y 14 sub def } forall
+/x 380 def
+[0.1 0.25 0.5 0.75 1.0] { /w exch def
+  w setlinewidth x y 70 add moveto x y 140 add lineto stroke /x x 20 add def } forall
+380 y 60 add moveto (vert 0.1 .. 1.0 pt) show
+% grey ramp 0..100% in 10% steps
+/y y 40 sub def
+0 1 10 { /i exch def 1 i 10 div sub setgray 72 i 45 mul add y 40 40 rectfill } for
+0 setgray 72 y 12 sub moveto (grey ramp 0% .. 100% black, 10% steps) show
+% 1-pt checker / tiny text in black box
+/y y 80 sub def
+72 y 200 50 rectfill 1 setgray /Times-Roman 9 F 80 y 20 add moveto (white on black 9 pt Times) show 0 setgray
+showpage
+%%EOF

@@ -1,0 +1,72 @@
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, max-age=0
+Pragma: no-cache
+Server: HP HTTP Server; HP Deskjet 2050 J510 series - CH350B; Serial Number: CN00TEST000001; Salsa_mp2 Built:Wed Apr 14, 2010 02:43:50PM {SLM2FN1006BR, ASIC id 0x00340100}
+Content-Type: text/xml
+Content-Length: 3591
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN. -->
+<prdcfgdyn2:ProductConfigDyn xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:prdcfgdyn2="http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2009/03/16" xmlns:prdcfgdyn="http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2007/11/05" xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2009/03/16 ../schemas/ledm2/ProductConfigDyn.xsd                               http://www.hp.com/schemas/imaging/con/ledm/productconfigdyn/2007/11/05 ../schemas/ProductConfigDyn.xsd                               http://www.hp.com/schemas/imaging/con/dictionaries/1.0/ ../schemas/dd/DataDictionaryMasterLEDM.xsd">
+	<dd:Version>
+		<dd:Revision>SVN.3284</dd:Revision>
+	</dd:Version>
+	<prdcfgdyn:ProductInformation>
+		<dd:Version><dd:Revision>SLM2FN1006BR</dd:Revision><dd:Date>2010-04-14</dd:Date></dd:Version>
+		<dd:MakeAndModel>Deskjet 2050 All-in-One J510a</dd:MakeAndModel>
+		<dd:MakeAndModelBase>Deskjet 2050 J510 series</dd:MakeAndModelBase>
+		<dd:UUID>abcd434e-3030-5445-5354-303030303031</dd:UUID>
+		<dd:SerialNumber>CN00TEST000001</dd:SerialNumber>
+		<dd:ProductNumber>CH350B</dd:ProductNumber>
+		<dd:ServiceID>21124</dd:ServiceID>
+		<dd:AvailableLanguages>
+			<dd:Language>en</dd:Language>
+		</dd:AvailableLanguages>
+		<dd:RegionInformation>
+			<dd:RegionIdentifier>4</dd:RegionIdentifier>
+			<dd:SuccessfulAttemptsRemaining>3</dd:SuccessfulAttemptsRemaining>
+			<dd:FailedAttemptsRemaining>50</dd:FailedAttemptsRemaining>
+		</dd:RegionInformation>
+		<dd:FirmwareDownloadID>4142010020b42c88604b5db718081a45dafebe1f56b42c88604b5db718081a45dafebe1f5600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</dd:FirmwareDownloadID>
+		<dd:ProductDerivativeNumber>4027461</dd:ProductDerivativeNumber>
+	</prdcfgdyn:ProductInformation>
+	<prdcfgdyn2:ProductSettings>
+		<dd:CompanyName>HP</dd:CompanyName>
+		<dd:PowerSaveTimeout>5minutes</dd:PowerSaveTimeout>
+		<dd:AutoOffTimeDetails>
+			<dd:ValueFloat>0.0</dd:ValueFloat>
+			<dd:TimeUnits>minutes</dd:TimeUnits>
+		</dd:AutoOffTimeDetails>
+		<prdcfgdyn:ProductLanguage>
+			<dd:DeviceLanguage>en</dd:DeviceLanguage>
+			<dd:PreferredLanguage>en</dd:PreferredLanguage>
+		</prdcfgdyn:ProductLanguage>
+		<prdcfgdyn:CountryAndRegionName>unitedStates</prdcfgdyn:CountryAndRegionName>
+		<dd:TimeStamp>2000-01-01T00:00:01</dd:TimeStamp>
+		<dd:TimeFormat>HR12</dd:TimeFormat>
+		<dd:DateFormat>MMMDDYYYY</dd:DateFormat>
+	</prdcfgdyn2:ProductSettings>
+	<prdcfgdyn:Memory>
+		<dd:AvailableMemory>4468</dd:AvailableMemory>
+		<dd:TotalMemory>4629</dd:TotalMemory>
+		<dd:MemorySlot>
+			<dd:DigitalStorageTypeEnum>DIMM</dd:DigitalStorageTypeEnum>
+			<dd:DigitalStorageConfig>
+				<dd:Capacity>
+					<dd:MaxCapacity>4629</dd:MaxCapacity>
+					<dd:Unit>kilobyte</dd:Unit>
+				</dd:Capacity>
+				<dd:DigitalStorageTypeEnum>ram</dd:DigitalStorageTypeEnum>
+				<dd:Sides>1</dd:Sides>
+			</dd:DigitalStorageConfig>
+			<dd:DigitalStorageConfig>
+				<dd:Capacity>
+					<dd:MaxCapacity>12</dd:MaxCapacity>
+					<dd:Unit>kilobyte</dd:Unit>
+				</dd:Capacity>
+				<dd:DigitalStorageTypeEnum>rom</dd:DigitalStorageTypeEnum>
+				<dd:Sides>1</dd:Sides>
+			</dd:DigitalStorageConfig>
+		</dd:MemorySlot>
+	</prdcfgdyn:Memory>
+</prdcfgdyn2:ProductConfigDyn>

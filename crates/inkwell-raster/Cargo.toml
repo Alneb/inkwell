@@ -1,0 +1,12 @@
+[package]
+name = "inkwell-raster"
+description = "CUPS raster v1/v3 (uncompressed) pages: read, write, and the header fields we use"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+
+[dev-dependencies]
+flate2.workspace = true

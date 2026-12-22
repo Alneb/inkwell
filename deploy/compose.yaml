@@ -1,0 +1,17 @@
+services:
+  inkwell:
+    image: ghcr.io/alneb/inkwell:latest
+    restart: unless-stopped
+    ports:
+      - "8631:8631"            # web app, printing (IPP), scanning (eSCL)
+      - "6566-6574:6566-6574"  # scanning with SANE
+    volumes:
+      - ./inkwell.json:/config/inkwell.json:ro
+      - inkwell:/var/lib/inkwell
+      - /dev/bus/usb:/dev/bus/usb
+    device_cgroup_rules:
+      - "c 189:* rmw"          # USB devices
+    group_add:
+      - "7"                    # the group that owns the printer, see docs/INSTALL.md
+volumes:
+  inkwell:

@@ -1,0 +1,12 @@
+[package]
+name = "inkwell-device"
+description = "The printer as one owned device: USB print pipe and LEDM (status, supplies, scan) over nusb, plus a fake for tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tracing.workspace = true
+inkwell-ledm.workspace = true
+nusb.workspace = true
+thiserror.workspace = true

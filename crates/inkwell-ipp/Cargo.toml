@@ -1,0 +1,20 @@
+[package]
+name = "inkwell-ipp"
+description = "IPP Everywhere printer: attributes from the PPD and host config, operations on the spool"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+inkwell-ppd.workspace = true
+inkwell-spool.workspace = true
+ipp = { version = "8", default-features = false }
+flate2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+num-traits = "0.2"
+
+[dev-dependencies]
+tempfile = "3"

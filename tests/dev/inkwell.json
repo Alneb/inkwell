@@ -1,0 +1,17 @@
+{
+  "ppd": "/usr/share/ppd/hpcups/hp-deskjet_2050_j510_series.ppd.gz",
+  "hpcups": "/usr/lib/cups/filter/hpcups",
+  "defaults": { "PageSize": "A4", "OutputMode": "Normal", "ColorModel": "KGray", "MediaType": "Plain" },
+  "spool_dir": "target/dev-spool",
+  "manual_duplex": {},
+  "ipp": {
+    "name": "Test printer",
+    "location": "Office",
+    "listen": "127.0.0.1:8631",
+    "color_modes": { "monochrome": { "ColorModel": "KGray" }, "color": { "ColorModel": "RGB" } },
+    "qualities": { "3": { "OutputMode": "FastDraft" }, "4": { "OutputMode": "Normal" }, "5": { "OutputMode": "Best" } },
+    "media_types": { "stationery": { "MediaType": "Plain" }, "photographic": { "MediaType": "Photo" } }
+  },
+  "web": { "admins": ["admin"] },
+  "send": { "paperless": { "url": "http://127.0.0.1:8641", "token_file": "tests/dev/paperless-token" } }
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN.-->
+<pldyn:ProductLogsDyn xsi:schemaLocation="http://www.hp.com/schemas/imaging/con/ledm/productlogsdyn/2008/01/16 ProductLogsDyn.xsd" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:pldyn="http://www.hp.com/schemas/imaging/con/ledm/productlogsdyn/2008/01/16" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dd:Version>
+		<dd:Revision>1.0</dd:Revision>
+		<dd:Date>2008-07-17</dd:Date>
+	</dd:Version>
+	<pldyn:EventLog>
+		<pldyn:Event>
+			<dd:SequenceNumber>403</dd:SequenceNumber>
+			<dd:EventOccurrences>3</dd:EventOccurrences>
+			<dd:EventCode>69552</dd:EventCode>
+			<dd:TotalImpressions PEID="5000">0</dd:TotalImpressions>
+		</pldyn:Event>
+		<pldyn:Event>
+			<dd:SequenceNumber>397</dd:SequenceNumber>
+			<dd:EventOccurrences>6</dd:EventOccurrences>
+			<dd:EventCode>69552</dd:EventCode>
+			<dd:TotalImpressions PEID="5000">0</dd:TotalImpressions>
+		</pldyn:Event>
+		<pldyn:Event>
+			<dd:SequenceNumber>396</dd:SequenceNumber>
+			<dd:EventOccurrences>1</dd:EventOccurrences>
+			<dd:EventCode>72451</dd:EventCode>
+			<dd:TotalImpressions PEID="5000">0</dd:TotalImpressions>
+		</pldyn:Event>
+		<pldyn:Event>
+			<dd:SequenceNumber>393</dd:SequenceNumber>
+			<dd:EventOccurrences>3</dd:EventOccurrences>
+			<dd:EventCode>69552</dd:EventCode>
+			<dd:TotalImpressions PEID="5000">0</dd:TotalImpressions>
+		</pldyn:Event>
+	</pldyn:EventLog>
+	<pldyn:ErrorLog></pldyn:ErrorLog>
+</pldyn:ProductLogsDyn>
+

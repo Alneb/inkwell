@@ -1,0 +1,38 @@
+[package]
+name = "inkwell"
+description = "Print and scan server for HP USB printers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = "0.2"
+inkwell-device.workspace = true
+inkwell-ledm.workspace = true
+inkwell-pipeline.workspace = true
+inkwell-raster.workspace = true
+inkwell-ppd.workspace = true
+inkwell-spool.workspace = true
+inkwell-pcl.workspace = true
+inkwell-ipp.workspace = true
+inkwell-escl.workspace = true
+inkwell-scan.workspace = true
+inkwell-sane.workspace = true
+tokio.workspace = true
+axum = { version = "0.8.9", features = ["multipart"] }
+futures-util = "0.3"
+rust-embed = "8"
+png = "0.17"
+jpeg-decoder = { version = "0.3", default-features = false }
+lopdf = { version = "0.46", default-features = false }
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+thiserror.workspace = true
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "multipart", "json"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+
+[dev-dependencies]
+tempfile = "3"

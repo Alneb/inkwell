@@ -1,0 +1,89 @@
+HTTP/1.1 200 OK
+Cache-Control: must-revalidate, max-age=0
+Pragma: no-cache
+Server: HP HTTP Server; HP Deskjet 2050 J510 series - CH350B; Serial Number: CN00TEST000001; Salsa_mp2 Built:Wed Apr 14, 2010 02:43:50PM {SLM2FN1006BR, ASIC id 0x00340100}
+Content-Type: text/xml
+Content-Length: 4550
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN. -->
+<ledm:DiscoveryTree xmlns:ledm="http://www.hp.com/schemas/imaging/con/ledm/2007/09/21" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/">
+	<dd:Version>
+		<dd:Revision>SVN.2730</dd:Revision>
+	</dd:Version>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ShopForSupplies.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmShopForSupplies</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/ljs/shopforsuppliesrequest/2007/11/07</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductUsageDyn.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductUsageDyn</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/productusagedyn/2007/12/11</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductStatusCap.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductStatusCap</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/ProductStatusCap/2007/10/31</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductStatusDyn.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductStatusDyn</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/ProductStatusDyn/2007/10/31</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductConfigCap.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductConfigCap</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/ProductConfigCap/2009/03/16</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductConfigDyn.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductConfigDyn</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/ProductConfigDyn/2009/03/16</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ConsumableConfigCap.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmConsumableConfigCap</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/ConsumableConfigCap/2007/11/19</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ConsumableConfigDyn.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmConsumableConfigDyn</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/ConsumableConfigDyn/2007/11/19</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductLogsCap.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductLogsCap</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/productlogsdyn/2008/10/01</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedTree>
+		<dd:ResourceURI>/DevMgmt/ProductLogsDyn.xml</dd:ResourceURI>
+		<dd:ResourceType>ledm:hpLedmProductLogsDyn</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/productlogsdyn/2008/09/01</dd:Revision>
+	</ledm:SupportedTree>
+	<ledm:SupportedIfc>
+		<ledm:ManifestURI>/Scan/ScanJobManifest.xml</ledm:ManifestURI>
+		<dd:ResourceType>ledm:hpLedmScanJobManifest</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24</dd:Revision>
+	</ledm:SupportedIfc>
+	<ledm:SupportedIfc>
+		<ledm:ManifestURI>/Calibration/CalibrationManifest.xml</ledm:ManifestURI>
+		<dd:ResourceType>ledm:hpCnxCalibrationManifest</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24</dd:Revision>
+	</ledm:SupportedIfc>
+	<ledm:SupportedIfc>
+		<ledm:ManifestURI>/DevMgmt/InternalPrintManifest.xml</ledm:ManifestURI>
+		<dd:ResourceType>ledm:hpLedmInternalPrintManifest</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24</dd:Revision>
+	</ledm:SupportedIfc>
+	<ledm:SupportedIfc>
+		<ledm:ManifestURI>/Jobs/JobsManifest.xml</ledm:ManifestURI>
+		<dd:ResourceType>ledm:hpLedmJobsManifest</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24</dd:Revision>
+	</ledm:SupportedIfc>
+	<ledm:SupportedIfc>
+		<ledm:ManifestURI>/EventMgmt/EventMgmtManifest.xml</ledm:ManifestURI>
+		<dd:ResourceType>ledm:hpLedmEventMgmtManifest</dd:ResourceType>
+		<dd:Revision>http://www.hp.com/schemas/imaging/con/ledm/manifest/2009/03/24</dd:Revision>
+	</ledm:SupportedIfc>
+</ledm:DiscoveryTree>

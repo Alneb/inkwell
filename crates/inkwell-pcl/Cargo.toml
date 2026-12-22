@@ -1,0 +1,12 @@
+[package]
+name = "inkwell-pcl"
+description = "Decoder for the printer data hpcups writes (PCL3GUI, Mode 10 rows): what would reach the paper, as pixels"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+
+[dev-dependencies]
+flate2.workspace = true

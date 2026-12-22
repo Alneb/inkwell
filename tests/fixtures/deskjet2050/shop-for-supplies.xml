@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--THIS DATA SUBJECT TO DISCLAIMER(S) INCLUDED WITH THE PRODUCT OF ORIGIN.-->
+<ss:ShopForSuppliesRequest xsi:schemaLocation="http://www.hp.com/schemas/imaging/ljs/shopforsuppliesrequest/2007/11/07 ShopForSupplies.xsd" xmlns:dd="http://www.hp.com/schemas/imaging/con/dictionaries/1.0/" xmlns:ss="http://www.hp.com/schemas/imaging/ljs/shopforsuppliesrequest/2007/11/07" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dd:Version>
+		<dd:Revision>SVN.2914</dd:Revision>
+	</dd:Version>
+	<ss:RequesterID type="x-inkjet-serial-number">CN00TEST000001</ss:RequesterID>
+	<ss:LocaleInformationSources>
+		<ss:LocaleInformationSource type="printing-device">
+			<dd:Language>en-US</dd:Language>
+		</ss:LocaleInformationSource>
+	</ss:LocaleInformationSources>
+	<ss:Devices>
+		<ss:Device>
+			<ss:GloballyUniqueDeviceModelID type="x-hp-device-sku-with-region-code">CH350B:4</ss:GloballyUniqueDeviceModelID>
+			<ss:GloballyUniqueDeviceID type="x-inkjet-serial-number">CN00TEST000001</ss:GloballyUniqueDeviceID>
+			<ss:Supplies>
+				<ss:Supply>
+					<ss:GloballyUniqueSupplyModelID type="x-inkjet-cartridge-series-A.3A" filter="true">000000000000000008CBDFE24E294489</ss:GloballyUniqueSupplyModelID>
+					<dd:Level>80</dd:Level>
+					<dd:MeasuredQuantityState>ok</dd:MeasuredQuantityState>
+				</ss:Supply>
+			</ss:Supplies>
+		</ss:Device>
+	</ss:Devices>
+	<ss:DeviceInfoSets>
+		<ss:DeviceInfoSet type="String">
+			<ss:DeviceInfoDeviceID type="x-inkjet-serial-number">CN00TEST000001</ss:DeviceInfoDeviceID>
+			<ss:DeviceInfoData><![CDATA[MFG:HP;MDL:Deskjet 2050 J510 series;CMD:PCL,DW-PCL,DESKJET,DYN;CLS:PRINTER;DES:CH350B;CID:HPIJVIPAV1;LEDMDIS:USB#07-01-02,USB#FF-CC-00;SN:CN00TEST000001;S:038000C486001021002c1f00050c0000000;J:                    ;Z:0102,05037460000000,0600,0c0,0e00000000,0f00000000,10000008000008,12000,147,150,16361a37460003000000000003,17000000000000;]]></ss:DeviceInfoData>
+		</ss:DeviceInfoSet>
+	</ss:DeviceInfoSets>
+</ss:ShopForSuppliesRequest>
+

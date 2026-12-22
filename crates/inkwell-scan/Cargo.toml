@@ -1,0 +1,13 @@
+[package]
+name = "inkwell-scan"
+description = "Scans as a stream of lines: device transfer (raw or JPEG), live cleanup, one scan at a time"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+inkwell-ledm.workspace = true
+inkwell-device.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+jpeg-decoder = { version = "0.3", default-features = false }

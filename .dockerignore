@@ -1,0 +1,10 @@
+target
+docs
+web/node_modules
+web/dist
+web/test/shots
+**/__pycache__
+.git
+.claude
+*.secret
+secrets

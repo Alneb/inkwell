@@ -1,0 +1,35 @@
+@import "./tokens.css";
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { -webkit-text-size-adjust: 100%; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--ins-accent); }
+button { font: inherit; color: inherit; }
+input, select { font: inherit; color: inherit; border-radius: 0; }
+:focus-visible { outline: 2px solid var(--ins-accent); outline-offset: 2px; }
+.mono { font-family: var(--ins-mono); }
+.muted { color: var(--ins-ink-2); }
+.fail { color: var(--ins-fail); }
+.ok { color: var(--ins-ok); }
+.busy { color: var(--ins-accent); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* A ruled section of a page. */
+.section { padding: 18px var(--pad); border-bottom: 1px solid var(--ins-rule-mid); }
+.section > .ins-label { display: block; margin-bottom: 8px; }
+:root { --pad: 20px; }
+@media (min-width: 900px) { :root { --pad: 24px; } }
+
+/* Option rows, as on the print page's options column. */
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: var(--ins-row) var(--pad); border-bottom: 1px solid var(--ins-rule-faint); }
+.row.stack { display: block; }
+.row.stack > .ins-seg { margin-top: 10px; }
+.hint { font-size: 12px; color: var(--ins-ink-2); margin-top: 8px; line-height: 1.4; }
+.field { border: 1px solid var(--ins-rule-mid); padding: 7px 10px; background: var(--ins-panel); font-family: var(--ins-mono); font-size: 13px; }
+select.field { font-family: var(--ins-sans); font-size: 14px; }
+
+.btn-block { width: 100%; }
+.ins-btn[disabled] { opacity: .45; cursor: default; }
+.error-box { border: 1px solid var(--ins-fail); color: var(--ins-fail); padding: 10px 12px; font-size: 14px; background: var(--ins-panel); }
+.note-box { border: 1px solid var(--ins-ink); padding: 14px 16px; background: var(--ins-panel); font-size: 15px; line-height: 1.45; }

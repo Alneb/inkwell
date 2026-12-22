@@ -1,0 +1,10 @@
+[package]
+name = "inkwell-ppd"
+description = "Minimal PPD reader: options, choices with their PostScript code, margins and paper sizes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+flate2.workspace = true
